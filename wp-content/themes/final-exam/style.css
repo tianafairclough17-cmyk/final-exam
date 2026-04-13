@@ -1,0 +1,66 @@
+/*
+Theme Name:     final exam
+Description:    
+Author:         tfairclough
+Template:       storefront
+
+(optional values you can add: Theme URI, Author URI, Version, License, License URI, Tags, Text Domain)
+*/
+:root {
+  --primary: #6BAF92;
+  --secondary: #A8D5BA;
+  --accent: #4E8C72;
+  --background: #F4FBF7;
+  --text: #2F3E34;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--text);
+  font-family: 'Poppins', sans-serif;
+}
+
+.navbar {
+  background-color: white;
+  padding: 1rem 2rem;
+  border-bottom: 2px solid var(--secondary);
+}
+
+h1, h2, h3 {
+  color: var(--accent);
+}
+
+button, .btn {
+  background-color: var(--primary);
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover, .btn:hover {
+  background-color: var(--accent);
+}
+
+.post-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  margin-bottom: 20px;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+section {
+  padding: 40px 20px;
+}
